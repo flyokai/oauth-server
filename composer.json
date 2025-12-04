@@ -1,0 +1,23 @@
+{
+    "name": "flyokai/oauth-server",
+    "description": "Flyokai oauth server for amphp application",
+    "require": {
+        "flyokai/application": "dev-dev@dev",
+        "flyokai/user": "dev-dev@dev",
+        "league/oauth2-server": "^9",
+        "lcobucci/jwt": "^5.0 <5.7"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "bootstrap.php",
+            "src/functions.php"
+        ],
+        "psr-4": {
+            "Flyokai\\OauthServer\\": "src/"
+        }
+    }
+}
