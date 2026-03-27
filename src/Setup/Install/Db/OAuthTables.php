@@ -63,22 +63,22 @@ class OAuthTables extends AbstractStep
             ->addConstraint(new Constraint\PrimaryKey('client_id'))
             ->addConstraint(new Constraint\UniqueKey(
                 'key',
-                'FTSU_OAUTH_CLIENT__KEY'
+                'FLYOK_OAUTH_CLIENT__KEY'
             ))
             ->addConstraint(new Constraint\UniqueKey(
                 'secret',
-                'FTSU_OAUTH_CLIENT__SECRET'
+                'FLYOK_OAUTH_CLIENT__SECRET'
             ))
             ->addConstraint(new Index(
                 'created',
-                'FTSU_OAUTH_CLIENT__CREATED'
+                'FLYOK_OAUTH_CLIENT__CREATED'
             ))
             ->addConstraint(new Index(
                 'updated',
-                'FTSU_OAUTH_CLIENT__UPDATED'
+                'FLYOK_OAUTH_CLIENT__UPDATED'
             ))
             ->addConstraint(new Constraint\ForeignKey(
-                'FTSU_OAUTH_CLIENT_USRID__FTSU_USER_USRID',
+                'FLYOK_OAUTH_CLIENT_USRID__FLYOK_USER_USRID',
                 'user_id',
                 UserTableName::USER->value,
                 'user_id',
@@ -120,22 +120,22 @@ class OAuthTables extends AbstractStep
             ->addConstraint(new Constraint\PrimaryKey('token_id'))
             ->addConstraint(new Constraint\UniqueKey(
                 'identifier',
-                'FTSU_OAUTH_TOKEN__IDENTIFIER'
+                'FLYOK_OAUTH_TOKEN__IDENTIFIER'
             ))
             ->addConstraint(new Index(
                 'created',
-                'FTSU_OAUTH_TOKEN__CREATED'
+                'FLYOK_OAUTH_TOKEN__CREATED'
             ))
             ->addConstraint(new Index(
                 'updated',
-                'FTSU_OAUTH_TOKEN__UPDATED'
+                'FLYOK_OAUTH_TOKEN__UPDATED'
             ))
             ->addConstraint(new Index(
                 'expires',
-                'FTSU_OAUTH_TOKEN__EXPIRES'
+                'FLYOK_OAUTH_TOKEN__EXPIRES'
             ))
             ->addConstraint(new Constraint\ForeignKey(
-                'FTSU_OAUTH_TOKEN_CLID__FTSU_OAUTH_CLIENT_CLID',
+                'FLYOK_OAUTH_TOKEN_CLID__FLYOK_OAUTH_CLIENT_CLID',
                 'client_id',
                 TableName::CLIENT->value,
                 'client_id',
@@ -177,22 +177,22 @@ class OAuthTables extends AbstractStep
             ->addConstraint(new Constraint\PrimaryKey('refresh_token_id'))
             ->addConstraint(new Constraint\UniqueKey(
                 'identifier',
-                'FTSU_OAUTH_REFRESH_TOKEN__IDENTIFIER'
+                'FLYOK_OAUTH_REFRESH_TOKEN__IDENTIFIER'
             ))
             ->addConstraint(new Index(
                 'created',
-                'FTSU_OAUTH_REFRESH_TOKEN__CREATED'
+                'FLYOK_OAUTH_REFRESH_TOKEN__CREATED'
             ))
             ->addConstraint(new Index(
                 'updated',
-                'FTSU_OAUTH_REFRESH_TOKEN__UPDATED'
+                'FLYOK_OAUTH_REFRESH_TOKEN__UPDATED'
             ))
             ->addConstraint(new Index(
                 'expires',
-                'FTSU_OAUTH_REFRESH_TOKEN__EXPIRES'
+                'FLYOK_OAUTH_REFRESH_TOKEN__EXPIRES'
             ))
             ->addConstraint(new Constraint\ForeignKey(
-                'FTSU_OAUTH_REFRESH_TOKEN_CLID__FTSU_OAUTH_CLIENT_CLID',
+                'FLYOK_OAUTH_REFRESH_TOKEN_CLID__FLYOK_OAUTH_CLIENT_CLID',
                 'client_id',
                 TableName::CLIENT->value,
                 'client_id',

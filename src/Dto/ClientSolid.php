@@ -11,7 +11,7 @@ class ClientSolid implements HasIdDto, HasAltId, Solid
 {
     use ClientTrait;
     use \Flyokai\DataMate\Helper\Solid;
-    private string $fragileClassName = Client::class;
+    private string $draftClassName = Client::class;
     public function __construct(
         public readonly GrantType $grant_type,
         public readonly string    $key,

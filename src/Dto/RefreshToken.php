@@ -2,14 +2,14 @@
 
 namespace Flyokai\OauthServer\Dto;
 
-use Flyokai\DataMate\Fragile;
+use Flyokai\DataMate\Draft;
 use Flyokai\DataMate\HasAltId;
 use Flyokai\DataMate\HasIdDto;
 
-class RefreshToken implements HasIdDto, HasAltId, Fragile
+class RefreshToken implements HasIdDto, HasAltId, Draft
 {
     use RefreshTokenTrait;
-    use \Flyokai\DataMate\Helper\Fragile;
+    use \Flyokai\DataMate\Helper\Draft;
     private string $solidClassName = RefreshTokenSolid::class;
     public function __construct(
         public readonly string  $identifier,

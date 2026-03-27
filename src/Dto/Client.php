@@ -2,15 +2,15 @@
 
 namespace Flyokai\OauthServer\Dto;
 
-use Flyokai\DataMate\Fragile;
+use Flyokai\DataMate\Draft;
 use Flyokai\DataMate\HasAltId;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\OauthServer\GrantType;
 
-class Client implements HasIdDto, HasAltId, Fragile
+class Client implements HasIdDto, HasAltId, Draft
 {
     use ClientTrait;
-    use \Flyokai\DataMate\Helper\Fragile;
+    use \Flyokai\DataMate\Helper\Draft;
     private string $solidClassName = ClientSolid::class;
     public function __construct(
         public readonly GrantType $grant_type,
