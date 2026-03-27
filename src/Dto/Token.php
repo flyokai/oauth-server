@@ -2,14 +2,14 @@
 
 namespace Flyokai\OauthServer\Dto;
 
-use Flyokai\DataMate\Fragile;
+use Flyokai\DataMate\Draft;
 use Flyokai\DataMate\HasAltId;
 use Flyokai\DataMate\HasIdDto;
 
-class Token implements HasIdDto, HasAltId, Fragile
+class Token implements HasIdDto, HasAltId, Draft
 {
     use TokenTrait;
-    use \Flyokai\DataMate\Helper\Fragile;
+    use \Flyokai\DataMate\Helper\Draft;
     private string $solidClassName = TokenSolid::class;
     public function __construct(
         public readonly string  $identifier,

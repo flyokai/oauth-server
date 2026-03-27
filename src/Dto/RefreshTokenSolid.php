@@ -10,7 +10,7 @@ class RefreshTokenSolid implements HasIdDto, HasAltId, Solid
 {
     use RefreshTokenTrait;
     use \Flyokai\DataMate\Helper\Solid;
-    private string $fragileClassName = RefreshToken::class;
+    private string $draftClassName = RefreshToken::class;
     public function __construct(
         public readonly string $identifier,
         public readonly int    $refresh_token_id,

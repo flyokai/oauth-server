@@ -40,7 +40,7 @@ class ClientRepository implements ClientRepositoryInterface
         $client->setIdentifier($clientIdentifier);
         $client->setName('Flyokai Amp Oauth');
         $client->setRedirectUri(
-            ($this->urlBuilderFactory)()->setPath('ftsu-app/oauth/home')->build()
+            ($this->urlBuilderFactory)()->setPath('flyok-app/oauth/home')->build()
         );
         $client->setConfidential();
 

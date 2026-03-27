@@ -20,8 +20,8 @@ class WebBootstrap implements ModuleBootstrap, TypeWeb
     {
         $container = $application->getContainer();
         $routes = [
-            ['GET', 'ftsu-app/oauth/home', $container->get(Controller\Home::class)],
-            ['POST', 'ftsu-app/oauth/access_token', $container->get(Controller\AccessToken::class)],
+            ['GET', 'flyok-app/oauth/home', $container->get(Controller\Home::class)],
+            ['POST', 'flyok-app/oauth/access_token', $container->get(Controller\AccessToken::class)],
         ];
 
         /** @var RouterBuilder $routerBuilder */

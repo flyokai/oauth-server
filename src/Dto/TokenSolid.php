@@ -10,7 +10,7 @@ class TokenSolid implements HasIdDto, HasAltId, Solid
 {
     use TokenTrait;
     use \Flyokai\DataMate\Helper\Solid;
-    private string $fragileClassName = Token::class;
+    private string $draftClassName = Token::class;
     public function __construct(
         public readonly string $identifier,
         public readonly int    $token_id,
