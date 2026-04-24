@@ -18,7 +18,7 @@ use Psr\Log\LoggerInterface;
 use Flyokai\Application\Http\Controller\GuestHandler;
 use Flyokai\OauthServer\AuthorizationServerProvider;
 use Flyokai\OauthServer\GrantType;
-use Wtsergo\Misc\PsrServerAdapter;
+use Flyokai\Misc\PsrServerAdapter;
 
 class AccessToken implements RequestHandler, GuestHandler
 {
@@ -39,7 +39,7 @@ class AccessToken implements RequestHandler, GuestHandler
      */
     public function handleRequest(Request $request): Response
     {
-        \Wtsergo\Misc\ProfilerFacade::enable();
+        \Flyokai\Misc\ProfilerFacade::enable();
         $psrResponseFactory = $this->psrResponseFactory();
         $psrServerRequestFactory = $this->psrServerRequestFactory();
         $psrServerAdapter = $this->psrServerAdapter($psrServerRequestFactory, $psrResponseFactory);
@@ -63,8 +63,8 @@ class AccessToken implements RequestHandler, GuestHandler
             $psrResponse = $psrResponse->withStatus(500)->withBody($body);
         }
         $response = $psrServerAdapter->fromPsrServerResponse($psrResponse, $request);
-        \Wtsergo\Misc\ProfilerFacade::clear();
-        \Wtsergo\Misc\ProfilerFacade::disable();
+        \Flyokai\Misc\ProfilerFacade::clear();
+        \Flyokai\Misc\ProfilerFacade::disable();
         return $response;
     }
 

@@ -16,7 +16,7 @@ use Psr\Http\Message\ServerRequestFactoryInterface as PsrServerRequestFactory;
 use Psr\Log\LoggerInterface;
 use Flyokai\Application\Http\Controller\ProtectedHandler;
 use Flyokai\OauthServer\ResourceServerProvider;
-use Wtsergo\Misc\PsrServerAdapter;
+use Flyokai\Misc\PsrServerAdapter;
 use Flyokai\OauthServer\Repositories;
 
 class Authorization implements \Flyokai\Application\Http\Controller\Authorization
