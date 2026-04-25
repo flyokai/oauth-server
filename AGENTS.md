@@ -1,5 +1,7 @@
 # flyokai/oauth-server
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 OAuth 2.0 server built on `league/oauth2-server` with AMPHP integration.
 
 ## Key Abstractions
