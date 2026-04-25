@@ -9,7 +9,7 @@
     },
     "minimum-stability": "dev",
     "license": [
-        "Proprietary"
+        "MIT"
     ],
     "autoload": {
         "files": [
