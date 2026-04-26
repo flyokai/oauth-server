@@ -2,8 +2,8 @@
     "name": "flyokai/oauth-server",
     "description": "Flyokai oauth server for amphp application",
     "require": {
-        "flyokai/application": "dev-dev@dev",
-        "flyokai/user": "dev-dev@dev",
+        "flyokai/application": "<1",
+        "flyokai/user": "<1",
         "league/oauth2-server": "^9",
         "lcobucci/jwt": "^5.0 <5.7"
     },
