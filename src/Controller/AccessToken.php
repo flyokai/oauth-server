@@ -39,6 +39,28 @@ class AccessToken implements RequestHandler, GuestHandler
      */
     public function handleRequest(Request $request): Response
     {
+        // Debug instrumentation — added to catch the periodic OAuth-handler stall we saw on
+        // 2026-05-11 where every accepted connection logged "Handling requests" but no response
+        // ever came back. Logs entry, exit (with elapsed ms), and fires a "still pending" warning
+        // after 5s if exit never arrives. The Fiber id lets us correlate with LinkPool diagnostics.
+        $fiberId = \Fiber::getCurrent() !== null ? spl_object_id(\Fiber::getCurrent()) : 0;
+        $startedAt = microtime(true);
+        $stillPending = true;
+        $this->logger->info(sprintf(
+            '[oauth-access-token] ENTER fiber=%d pid=%d',
+            $fiberId,
+            getmypid(),
+        ));
+        $stuckTimerId = \Revolt\EventLoop::delay(5.0, function () use ($fiberId, $startedAt, &$stillPending) {
+            if ($stillPending) {
+                $this->logger->warning(sprintf(
+                    '[oauth-access-token] STILL_PENDING fiber=%d elapsed=%.2fs',
+                    $fiberId,
+                    microtime(true) - $startedAt,
+                ));
+            }
+        });
+
         \Flyokai\Misc\ProfilerFacade::enable();
         $psrResponseFactory = $this->psrResponseFactory();
         $psrServerRequestFactory = $this->psrServerRequestFactory();
@@ -65,6 +87,15 @@ class AccessToken implements RequestHandler, GuestHandler
         $response = $psrServerAdapter->fromPsrServerResponse($psrResponse, $request);
         \Flyokai\Misc\ProfilerFacade::clear();
         \Flyokai\Misc\ProfilerFacade::disable();
+
+        $stillPending = false;
+        \Revolt\EventLoop::cancel($stuckTimerId);
+        $this->logger->info(sprintf(
+            '[oauth-access-token] EXIT fiber=%d elapsed=%.2fms status=%d',
+            $fiberId,
+            (microtime(true) - $startedAt) * 1000,
+            $psrResponse->getStatusCode(),
+        ));
         return $response;
     }
 
