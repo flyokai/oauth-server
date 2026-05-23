@@ -2,7 +2,10 @@
 
 namespace Flyokai\OauthServer\RefreshToken;
 
+use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
+use CuyZ\Valinor\MapperBuilder;
 use Flyokai\Application\Base\AbstractRepository;
+use Flyokai\Application\DB\InfraConnectionPool;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\OauthServer\Dto\RefreshToken;
 use Flyokai\OauthServer\Dto\RefreshTokenSolid;
@@ -10,6 +13,13 @@ use Flyokai\OauthServer\Setup\TableName;
 
 class RefreshTokenRepositoryImpl extends AbstractRepository implements RefreshTokenRepository
 {
+    public function __construct(
+        #[ServiceParameter] InfraConnectionPool $connectionPool,
+        MapperBuilder $mapperBuilder = new MapperBuilder
+    ) {
+        parent::__construct($connectionPool, $mapperBuilder);
+    }
+
     public function tableName(): string
     {
         return TableName::REFRESH_TOKEN->value;

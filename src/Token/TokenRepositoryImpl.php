@@ -2,7 +2,10 @@
 
 namespace Flyokai\OauthServer\Token;
 
+use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
+use CuyZ\Valinor\MapperBuilder;
 use Flyokai\Application\Base\AbstractRepository;
+use Flyokai\Application\DB\InfraConnectionPool;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\OauthServer\Dto\Token;
 use Flyokai\OauthServer\Dto\TokenSolid;
@@ -10,6 +13,13 @@ use Flyokai\OauthServer\Setup\TableName;
 
 class TokenRepositoryImpl extends AbstractRepository implements TokenRepository
 {
+    public function __construct(
+        #[ServiceParameter] InfraConnectionPool $connectionPool,
+        MapperBuilder $mapperBuilder = new MapperBuilder
+    ) {
+        parent::__construct($connectionPool, $mapperBuilder);
+    }
+
     public function tableName(): string
     {
         return TableName::TOKEN->value;
