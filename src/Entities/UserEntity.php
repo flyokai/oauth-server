@@ -6,7 +6,7 @@ use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use CuyZ\Valinor\Mapper\MappingError;
 use League\OAuth2\Server\Entities\UserEntityInterface;
 use Flyokai\Application\Dto\Acl\RoleSolid;
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\OauthServer\Exception\EntityNotFoundException as OAuthEntityNotFoundException;
 use Flyokai\OauthServer\Exception\OAuthServerException;
 use Flyokai\User\Dto\UserSolid;

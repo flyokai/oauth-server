@@ -9,7 +9,7 @@ use League\OAuth2\Server\Entities\ClientEntityInterface;
 use League\OAuth2\Server\Entities\UserEntityInterface;
 use League\OAuth2\Server\Repositories\UserRepositoryInterface;
 use Flyokai\Application\Application\Crypt\Hash as CryptHash;
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\OauthServer\Entities\UserEntity;
 use Flyokai\User\User\UserRepository as DbUserRepository;
 use Flyokai\User\User\UserRepositoryImpl as DbUserRepositoryImpl;

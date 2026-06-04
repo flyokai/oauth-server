@@ -6,7 +6,7 @@ use Amp\Injector\Meta\ParameterAttribute\FactoryParameter;
 use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use CuyZ\Valinor\Mapper\MappingError;
 use League\OAuth2\Server\Repositories\ClientRepositoryInterface;
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\Application\Http\UrlBuilder;
 use Flyokai\OauthServer\GrantType;
 use Flyokai\OauthServer\Entities\ClientEntity;

@@ -2,7 +2,7 @@
 
 namespace Flyokai\OauthServer\RefreshToken;
 
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\OauthServer\Dto\RefreshToken;
 use Flyokai\OauthServer\Dto\RefreshTokenSolid;

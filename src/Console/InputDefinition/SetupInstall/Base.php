@@ -2,7 +2,7 @@
 
 namespace Flyokai\OauthServer\Console\InputDefinition\SetupInstall;
 
-use Flyokai\Application\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
 use Flyokai\Generic\State;
 use Flyokai\Generic\Tuner;
 use Flyokai\OauthServer\ConfigPath as MyConfigPath;

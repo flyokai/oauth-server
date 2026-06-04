@@ -12,7 +12,7 @@ use GuzzleHttp\Psr7\Response as GuzzleResponse;
 use GuzzleHttp\Psr7\ServerRequest as GuzzleServerRequest;
 use Psr\Http\Message\RequestFactoryInterface as PsrRequestFactory;
 use Flyokai\Application\Http\Controller\GuestHandler;
-use Flyokai\Application\Http\Controller\ProtectedHandler;
+use Flyokai\ApplicationCore\Http\Controller\ProtectedHandler;
 use Flyokai\Misc\PsrServerAdapter;
 use Psr\Http\Message\ServerRequestFactoryInterface as PsrServerRequestFactory;
 use Psr\Http\Message\ResponseFactoryInterface as PsrResponseFactory;

@@ -4,7 +4,7 @@ namespace Flyokai\OauthServer;
 
 use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use League\OAuth2\Server\ResourceServer;
-use Flyokai\Application\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
 use Flyokai\OauthServer\ConfigPath as MyConfigPath;
 
 class ResourceServerProvider

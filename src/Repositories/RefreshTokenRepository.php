@@ -7,7 +7,7 @@ use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use League\OAuth2\Server\Entities\RefreshTokenEntityInterface;
 use League\OAuth2\Server\Exception\OAuthServerException;
 use League\OAuth2\Server\Repositories\RefreshTokenRepositoryInterface;
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\OauthServer\Dto\RefreshToken as RefreshTokenDto;
 use Flyokai\OauthServer\Entities\ClientEntity;
 use Flyokai\OauthServer\Entities\RefreshTokenEntity;

@@ -2,7 +2,7 @@
 
 namespace Flyokai\OauthServer\Client;
 
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\OauthServer\Dto\Client;
 use Flyokai\OauthServer\Dto\ClientSolid;

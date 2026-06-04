@@ -2,10 +2,15 @@
     "name": "flyokai/oauth-server",
     "description": "Flyokai oauth server for amphp application",
     "require": {
-        "flyokai/application": "dev-dev@dev",
-        "flyokai/user": "dev-dev@dev",
-        "league/oauth2-server": "^9",
-        "lcobucci/jwt": "^5.0 <5.7"
+        "flyokai/application": "self.version",
+        "flyokai/user": "self.version",
+        "league/oauth2-server": "^8.5 || ^9",
+        "lcobucci/jwt": "^5.0 <5.7",
+        "flyokai/data-mate": "self.version",
+        "flyokai/symfony-console": "self.version",
+        "flyokai/generic": "self.version",
+        "flyokai/misc": "self.version",
+        "flyokai/application-core": "self.version"
     },
     "minimum-stability": "dev",
     "license": [

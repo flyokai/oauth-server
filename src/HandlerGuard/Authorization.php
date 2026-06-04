@@ -14,7 +14,7 @@ use League\OAuth2\Server\Exception\OAuthServerException;
 use Psr\Http\Message\ResponseFactoryInterface as PsrResponseFactory;
 use Psr\Http\Message\ServerRequestFactoryInterface as PsrServerRequestFactory;
 use Psr\Log\LoggerInterface;
-use Flyokai\Application\Http\Controller\ProtectedHandler;
+use Flyokai\ApplicationCore\Http\Controller\ProtectedHandler;
 use Flyokai\OauthServer\ResourceServerProvider;
 use Flyokai\Misc\PsrServerAdapter;
 use Flyokai\OauthServer\Repositories;

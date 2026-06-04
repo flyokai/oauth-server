@@ -10,7 +10,7 @@ use League\OAuth2\Server\Grant\ClientCredentialsGrant;
 use League\OAuth2\Server\Grant\GrantTypeInterface;
 use League\OAuth2\Server\Grant\PasswordGrant;
 use League\OAuth2\Server\Grant\RefreshTokenGrant;
-use Flyokai\Application\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
 use Flyokai\Application\Application\ConfigPath as AppConfigPath;
 use Flyokai\OauthServer\ConfigPath as MyConfigPath;
 use Flyokai\OauthServer\Exception\OAuthServerException as MyOAuthServerException;

@@ -2,12 +2,12 @@
 
 namespace Flyokai\OauthServer\Setup\Install\Init;
 
-use Flyokai\Application\Application\Config as AppConfig;
-use Flyokai\Application\Application\Config\ConfigPile as AppConfigPile;
+use Flyokai\ApplicationCore\Application\Config as AppConfig;
+use Flyokai\ApplicationCore\Application\Config\ConfigPile as AppConfigPile;
 use Flyokai\OauthServer\ConfigPath as MyConfigPath;
 use Flyokai\OauthServer\Console\InputDefinition\SetupInstall\Base as MyInputDefinition;
-use Flyokai\Application\Setup\AbstractStep;
-use Flyokai\Application\Setup\Context;
+use Flyokai\ApplicationCore\Setup\AbstractStep;
+use Flyokai\ApplicationCore\Setup\Context;
 
 class InitConfig extends AbstractStep
 {
